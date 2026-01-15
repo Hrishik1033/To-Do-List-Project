@@ -1,9 +1,9 @@
 import { useState } from 'react'
-import ToDo from './pages/ToDo'
+import ToDo from './Components/ToDo'
 import './App.css'
 import { Routes,Route} from "react-router-dom"
-import Home from './pages/Home'
-import NavBar from './pages/NavBar'
+import Home from './Components/Home'
+import NavBar from './Components/NavBar'
 function App() {
 
   return (
